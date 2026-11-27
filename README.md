@@ -1,9 +1,7 @@
 ### Hi there 👋 
 
-# I'm Alberto Varela, a full stack developer based in Bilbao
+:computer: I’m currently working at [Paired](https://www.paired.com/) as Senior Software Engineer to make couple relationships happier and healthier.
 
-- :computer: I’m currently working at [Paired](https://www.paired.com/) as Senior Software Engineer to make couple relationships happier and healthier.
-- :family_man_woman_girl_girl: Father of two brave twins
 - ⚡ My website: [albertovarela.net](https://www.albertovarela.net/)
 - 💼 LinkedIn: [in/artberri](https://www.linkedin.com/in/artberri/)
 - 🦋 Bluesky: [@albertovarela.net](https://bsky.app/profile/albertovarela.net)
