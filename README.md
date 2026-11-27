@@ -24,6 +24,11 @@
 ## ✍️ Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [I Barely Write Code Now, and Somehow I&#39;m OK with It](https://www.albertovarela.net/blog/2026/11/barely-write-code-now/)
+- [Claude Code Talks Too Much, So I Moved the Noise to the Side](https://www.albertovarela.net/blog/2026/11/claude-code-talks-too-much/)
+- [Programming with AI, Without the Hype](https://www.albertovarela.net/blog/2026/02/programming-with-ai/)
+- [How a Time Zone Change Could Break Your Apps](https://www.albertovarela.net/blog/2025/10/time-zone-change-break-apps/)
+- [Why You Should Have Your Own Website &lpar;and How I Built Mine&rpar;](https://www.albertovarela.net/blog/2024/11/your-own-website/)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
