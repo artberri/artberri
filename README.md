@@ -3,9 +3,28 @@
 # I'm Alberto Varela, a full stack developer based in Bilbao
 
 - :computer: I’m currently working at [Paired](https://www.paired.com/) as Senior Software Engineer to make couple relationships happier and healthier.
-- :love_letter: You can reach me via [@artberri](https://twitter.com/artberri) on Twitter or write me an email to [hello@albertovarela.net](mailto:hello@albertovarela.net)
 - :family_man_woman_girl_girl: Father of two brave twins
 - ⚡ My website: [albertovarela.net](https://www.albertovarela.net/)
+- 💼 LinkedIn: [in/artberri](https://www.linkedin.com/in/artberri/)
+- 🦋 Bluesky: [@albertovarela.net](https://bsky.app/profile/albertovarela.net)
+
+## 📦 Open source
+
+| Project | What it does |
+|---|---|
+| [skills](https://github.com/artberri/skills) | My agent skills for Claude Code: portable ones for every project, plus templates to adapt per project |
+| [sideline](https://github.com/artberri/sideline) | A Claude Code mod that moves long commands, diffs and tool chatter into a tidy side pane |
+| [diod](https://github.com/artberri/diod) | A very opinionated IoC container and dependency injector for TypeScript |
+| [rollup-plugin-istanbul](https://github.com/artberri/rollup-plugin-istanbul) | Seamless integration between Rollup and Istanbul |
+| [express-http-context2](https://github.com/artberri/express-http-context2) | Request-scoped storage for Express.js based on AsyncLocalStorage |
+| [vscode-unsafe-typescript](https://github.com/artberri/vscode-unsafe-typescript) | VS Code extension that visually marks out unsafe TypeScript features |
+| [monorepo-focus-workspace](https://github.com/artberri/monorepo-focus-workspace) | A partial tree view of a monorepo, so you can focus on the task at hand |
+| [sidr](https://github.com/artberri/sidr) 🪦 | jQuery side menus. Nobody needs this anymore, but it got close to 3k stars, so it keeps its line |
+
+## ✍️ Latest posts
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
 
 <!--
 
